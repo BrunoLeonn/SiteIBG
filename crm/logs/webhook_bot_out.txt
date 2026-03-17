@@ -1,0 +1,4 @@
+{"to":"5551997153475","body":"Olá, *Teste*! 👋 Seja bem-vindo ao Instituto Bruno Gaspar.\n\nEscolha uma opção:\n💰 *Financeiro*\n📝 *Notas*\n📄 *Declarações*\n💬 *Atendente*"}
+{"to":"5548991952333","body":"👋 Olá! Não encontramos seu cadastro.\nPor favor, envie seu *nome completo* para iniciarmos o atendimento."}
+{"to":"5551997153475","body":"Olá, *Teste*! 👋 Seja bem-vindo ao Instituto Bruno Gaspar.\n\nEscolha uma opção:\n💰 *Financeiro*\n📝 *Notas*\n📄 *Declarações*\n💬 *Atendente*"}
+{"to":"5551997153475","body":"Olá, *Teste*! 👋 Seja bem-vindo ao Instituto Bruno Gaspar.\n\nEscolha uma opção:\n💰 *Financeiro*\n📝 *Notas*\n📄 *Declarações*\n💬 *Atendente*"}

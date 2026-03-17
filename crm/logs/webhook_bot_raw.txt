@@ -1,0 +1,12 @@
+2025-11-01 11:12:51
+{"from":"555197153475","to":"554891952333","name":"Andreara Bianca","body":"fvfvwfvwf","type":"chat","message_id":"3EB09A03D40590638A6821","timestamp":1762006370,"media_name":null,"media_url":null}
+
+2025-11-01 11:14:32
+{"from":"554891952333","to":"554891952333","name":"Cardoso da CustOffice","body":"Teste","type":"chat","message_id":"A5D602A7F4FFA25110B309624AD797B6","timestamp":1762006470}
+
+2025-11-01 11:19:35
+{"from":"555197153475","to":"554891952333","name":"Andreara Bianca","body":"wfvwefvwefve","type":"chat","message_id":"3EB08F620C8C7F478CA626","timestamp":1762006774,"media_name":null,"media_url":null}
+
+2025-11-01 11:21:37
+{"from":"555197153475","to":"554891952333","name":"Andreara Bianca","body":"dvwfvwefvw","type":"chat","message_id":"3EB0F9DBD23C922FA0203A","timestamp":1762006895,"media_name":null,"media_url":null}
+

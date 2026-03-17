@@ -1,0 +1,33 @@
+2025-11-01 11:27:43
+{"from":"555197153475","to":"554891952333","name":"Andreara Bianca","body":"zdfbsfdbsfdb","type":"chat","message_id":"3EB032AC740268EBE1099D","timestamp":1762007262,"media_name":null,"media_url":null}
+
+2025-11-01 11:28:08
+{"from":"559391491133","to":"554891952333","name":"Diego Imóveis","body":"Esse policial é muito fuleragem","type":"video","message_id":"A51F986CB3E867FEF66F22C4FA673C00","timestamp":1762007284,"media_name":"midia_1762007288081","media_url":"C:\\bot-whatsapp\\midias\\midia_1762007288081"}
+
+2025-11-01 11:28:09
+{"from":"559391491133","to":"554891952333","name":"Diego Imóveis","body":"Kkkkkkk","type":"chat","message_id":"A59BC14E4D0801F03257A343DC1C96B4","timestamp":1762007287,"media_name":null,"media_url":null}
+
+2025-11-01 11:47:50
+{"from":"555197153475","to":"554891952333","name":"Andreara Bianca","body":"vfvsfdvsf","type":"chat","message_id":"3EB05561994320439F0153","timestamp":1762008469,"media_name":null,"media_url":null}
+
+2025-11-01 11:52:22
+{"from":"555197153475","to":"554891952333","name":"Andreara Bianca","body":"tttttttttttttttttttttttttt","type":"chat","message_id":"3EB071409F363BBAE55572","timestamp":1762008741,"media_name":null,"media_url":null}
+
+2025-11-01 11:53:35
+{"from":"120363403654389873","to":"554891952333","name":"Teste","body":"","type":"e2e_notification","message_id":"3EB04C23382498F30E11","timestamp":1762008813,"media_name":null,"media_url":null}
+
+2025-11-01 12:03:46
+{"from":"555197153475","to":"554891952333","name":"Andreara Bianca","body":"Saindo amor","type":"chat","message_id":"AC7D355335401F27CE44778D7D32884A","timestamp":1762009425,"media_name":null,"media_url":null}
+
+2025-11-01 12:29:13
+{"from":"559391491133","to":"554891952333","name":"Diego Imóveis","body":"","type":"video","message_id":"A5DACADB590317C54A7F058CBA43E0F5","timestamp":1762010945,"media_name":"midia_1762010953137.jpg","media_url":"C:\\bot-whatsapp\\midias\\midia_1762010953137.jpg"}
+
+2025-11-01 13:06:11
+{"from":"559391491133","to":"554891952333","name":"Diego Imóveis","body":"","type":"video","message_id":"A53E6FD2A8670FF68C05C43135040DF7","timestamp":1762013161,"media_name":"midia_1762013171179.jpg","media_url":"C:\\bot-whatsapp\\midias\\midia_1762013171179.jpg"}
+
+2025-11-01 13:14:38
+{"from":"559391491133","to":"554891952333","name":"Diego Imóveis","body":"","type":"image","message_id":"A54CF9391A3F991DF3F7753FF8B60FED","timestamp":1762013676,"media_name":"midia_1762013678115.jpg","media_url":"C:\\bot-whatsapp\\midias\\midia_1762013678115.jpg"}
+
+2025-11-01 13:14:50
+{"from":"559391491133","to":"554891952333","name":"Diego Imóveis","body":"","type":"audio","message_id":"A501E6DDA7D8E82DDDCF4D23EE515062","timestamp":1762013689,"media_name":"midia_1762013690505.jpg","media_url":"C:\\bot-whatsapp\\midias\\midia_1762013690505.jpg"}
+

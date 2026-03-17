@@ -1,0 +1,1379 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+  <head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="TemplateMo">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+
+    <title>IBG</title>
+
+    <!-- Bootstrap core CSS -->
+   
+
+
+<!-- Bootstrap CSS via CDN -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script>
+
+    <!-- Additional CSS Files -->
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/owl.css">
+    <link rel="stylesheet" href="assets/css/lightbox.css">
+
+<style>
+        /* Estilo para o modal */
+        .modal-overlay {
+            display: none; /* Inicialmente oculto */
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5); /* Fundo semi-transparente */
+            z-index: 9999;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .modal-content {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+            position: relative;
+        }
+        
+        .modal-content img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        /* Botão de fechar */
+        .close-btn {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: #115270;
+            color: #ffffff;
+            border: none;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            line-height: 1;
+            text-align: center;
+        }
+    </style>
+
+<style>
+    /* Estilo para o botão de fechar para garantir visibilidade */
+    .close-btn {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        background-color: #115270;
+        color: #ffffff;
+        border: none;
+        border-radius: 50%;
+        width: 30px;
+        height: 30px;
+        cursor: pointer;
+        font-size: 18px;
+        font-weight: bold;
+        line-height: 1;
+        text-align: center;
+        z-index: 100; /* Garante que o botão fique no topo */
+    }
+
+    /* Estilos de sobreposição */
+    .image-link {
+        position: relative;
+        display: inline-block;
+    }
+
+    .image-link img {
+        display: block;
+    }
+
+    /* Efeito de sobreposição */
+    .overlay-click {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(255, 255, 255, 0.3);
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        z-index: 10; /* Z-index menor que o botão de fechar */
+    }
+
+    .image-link:hover .overlay-click {
+        opacity: 1;
+    }
+</style>
+
+<style>
+.floating-button {
+  position: fixed;
+ right: 10px; /* Distância da parte direita da página */
+  bottom: 35px; /* Distância da parte inferior da página */
+ width: 60px; /* Defina o tamanho desejado */
+  height: 60px;
+  padding: 0; /* Remova o padding */
+  z-index: 1000; /* Garante que fique sobre outros elementos */
+  transition: background-color 0.3s ease; /* Animação suave ao interagir */
+}
+</style>
+
+
+  </head>
+
+<body>
+<!-- Modal com botão de fechar 
+<div id="modal" class="modal-overlay">
+    <div class="modal-content">
+        
+        <button class="close-btn" onclick="closeModal()" style="z-index: 100;">×</button>
+        
+        <a href="https://wa.me/+559182160452?text=Oi%20eu%20vim%20do%20site%2C%20quero%20que%20entre%20em%20contato" class="image-link">
+            <!-- Imagem principal --
+            <img src="assets/images/black1.jpeg" title="Click para saber mais" style="position: relative;">
+            <p>Click para saber mais</p>
+            
+            <!-- Ícone transparente de clique ou sobreposição --
+            <div class="overlay-click"></div>
+        </a>
+    </div>
+</div>-->
+
+  <!-- Sub Header -->
+  <div class="sub-header">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 col-sm-8">
+          <div class="left-content">
+            <p>Somos o&nbsp;<em>Instituto Bruno Gaspar</em> , faça parte da instituição que é referência na região.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-sm-4">
+          <div class="right-icons">
+            <ul>
+              <li><a href="#"><i class="fa fa-facebook"></i></a></li>
+              <li><a href="#"><i class="fa fa-twitter"></i></a></li>
+              <li><a href="#"><i class="fa fa-behance"></i></a></li>
+              <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ***** Header Area Start ***** -->
+  <header class="header-area header-sticky">
+      <div class="container">
+          <div class="row">
+              <div class="col-12">
+			  
+                  <nav class="main-nav">
+                      <!-- ***** Logo Start ***** -->
+                    
+					<a href="index.html" class="logo">
+                      <img src = "img/logo2.png" width="20">
+                      </a>
+                      <!-- ***** Logo End ***** -->
+                      <!-- ***** Menu Start ***** -->
+                      <ul class="nav">
+                          <li class="scroll-to-section"><a href="#top" class="active">Institucional</a></li>
+                          <li><a href="#courses">Capacitações</a></li>
+                          <!--<li class="scroll-to-section"><a href="#apply">Apply Now</a></li>-->
+                          <li class="has-sub">
+                              <a href="javascript:void(0)">Cursos</a>
+                              <ul class="sub-menu">
+                                  <li><a href="">Pós Graduação</a></li>
+                                  <li><a href="">Tecnicos</a></li>
+								  <li><a href="">Cursos livres</a></li>
+                              </ul>
+                          </li>
+                         						                            
+                              <li class="has-sub">
+                              <a href="javascript:void(0)">Portal</a>
+                              <ul class="sub-menu">
+							   <li><a href="login.php">Admin</a></li>
+                                  <li><a href="alunos/login.php">Alunos</a></li>
+                                  <li><a href="professor/login.php">Docentes</a></li>
+								  <li><a href="login.php">Secretaria</a></li>
+                              </ul>
+                          </li>
+                      
+                          <li class="scroll-to-section"><a href="#contact">Contatos</a></li> 
+                      </ul>        
+                      <a class='menu-trigger'>
+                          <span>Menu</span>
+                      </a>
+                      <!-- ***** Menu End ***** -->
+                  </nav>
+              </div>
+          </div>
+      </div>
+  </header>
+  
+  <!-- ***** Main Banner Area Start ***** -->
+  <section class="section main-banner" id="top" data-section="section1">
+      <video autoplay muted loop id="bg-video">
+          <source src="assets/images/course-video.mp4" type="video/mp4" />
+      </video>
+
+      <div class="video-overlay header-text">
+          <div class="container">
+            <div class="row">
+              <div class="col-lg-12">
+                <div class="caption">
+              <h6>Olá futuro profisssional</h6>
+              <h2>Bem vindo ao Instituto Bruno Gaspar</h2>
+              <p>Profissionais da área de saúde e outros setores, este é o seu momento!Estamos  em Castanhal, 
+			  trazendo oportunidades imperdíveis para quem deseja se especializar, crescer e se destacar. Com uma equipe de professores 
+			  altamente qualificada, estrutura moderna e cursos focados nas demandas do mercado, estamos prontos para impulsionar a sua 
+			  carreira. 
+
+
+            <!-- <div class="main-button-red">
+                  <div class="scroll-to-section"><a href="" data-bs-toggle="modal" data-bs-target="#formModalCustom" >Inscreva-se !</a></div>
+              </div>-->
+          </div>
+              </div>
+            </div>
+          </div>
+      </div>
+  </section>
+  <!-- ***** Main Banner Area End ***** -->
+
+  <section class="services">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12">
+        <div class="owl-service-item owl-carousel">
+          <a href="" data-bs-toggle="modal" data-bs-target="#formModalCustom" data-cursoescolhido="Ventosaterapia"><div class="card text-white shadow-lg border-0 rounded-4 overflow-hidden">
+            <img src="assets/images/campanha1.jpeg" alt="">
+          </div></a>
+          <a href="" data-bs-toggle="modal" data-bs-target="#formModalCustom" data-cursoescolhido="Tecnico em enfermagem" ><div class="card text-white shadow-lg border-0 rounded-4 overflow-hidden">
+            <img src="assets/images/campanha2.jpeg" alt="">
+          </div></a>
+          <a href="" data-bs-toggle="modal" data-bs-target="#formModalCustom" data-cursoescolhido="Coleta de exames laboratoriais"><div class="card text-white shadow-lg border-0 rounded-4 overflow-hidden">
+            <img src="assets/images/campanha3.jpeg" alt="">
+          </div></a>
+          <a href="" data-bs-toggle="modal" data-bs-target="#formModalCustom" data-cursoescolhido="Reciclagem em enfermagem"><div class="card text-white shadow-lg border-0 rounded-4 overflow-hidden">
+            <img src="assets/images/campanha4.jpeg" alt="">
+          </div></a>
+          <a href="" data-bs-toggle="modal" data-bs-target="#formModalCustom" data-cursoescolhido="Anatomia e fisologia"><div class="card text-white shadow-lg border-0 rounded-4 overflow-hidden">
+            <img src="assets/images/campanha5.jpeg" alt="">
+          </div></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Adicione este CSS ao seu arquivo de estilos */
+  .card img {
+    width: 100%; /* A imagem preenche a largura do card */
+    height: 400px; /* Defina a altura desejada para suas imagens */
+    
+    display: block; /* Remove possíveis espaços extras abaixo da imagem */
+  }
+
+  .card {
+    height: auto; /* Permite que o card se ajuste ao conteúdo, mas a imagem já tem altura fixa */
+  }
+</style>
+
+  <section class="upcoming-meetings" id="meetings">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="section-heading">
+            <h2>Nossos cursos</h2>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="categories">
+            <h4>Disponíveis para inscrição </h4>
+			   <ul class="list-unstyled">
+           
+              <li><a href="" class="filter-btn" data-filter="pos" >Pós-Graduação</a></li></br>
+              <li><a href="" class="filter-btn"  data-filter="tec">Cursos Técnico</a></li></br>
+              <li><a href="" class="filter-btn" data-filter="livre">Cursos livres</a></li>
+	                          
+            </ul>
+			
+            <div class="main-button-red">
+              <a href="meetings.html">Todos os cursos</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <div class="row">    
+			
+		    <div class="col-md-6">
+              <div class="meeting-item" data-category="pos">
+                <div class="thumb">
+                  <div class="price">
+                    <span>R$220.00</span>
+                  </div>
+                  <a href=""><img src="assets/images/obstetricia.jpg" alt="Student Training"></a>
+                </div>
+                <div class="down-content">
+                  <!--<div class="date">
+                    <h6>Nov <span>30</span></h6>
+                  </div>-->
+                  <a href=""><h4>Ginecologia e Obstetricia</h4></a>               
+				  <ul class="nav justify-content-end">
+					<li class="nav-item d-flex justify-content-center">
+						<a href="#" class="flex-shrink-0 btn btn-sm px-3 me-2" style="border-radius: 30px 0 0 30px; background-color: #115270; border-color: #115270; color: #ffffff;" data-bs-toggle="modal" data-bs-target="#modalementas" data-file="obstetricia.php">Saiba mais</a>
+						<a href="#" class="flex-shrink-0 btn btn-sm px-3" style="border-radius: 0 30px 30px 0; background-color: #115270; border-color: #115270; color: #ffffff;" data-bs-toggle="modal" data-bs-target="#formModalCustom">Inscreva-se</a>
+					</li>  
+				  </ul>
+                </div>
+              </div>
+            </div>
+			
+		  <div class="col-md-6">
+              <div class="meeting-item" data-category="pos">
+                <div class="thumb">
+                  <div class="price">
+                    <span>R$220.00</span>
+                  </div>
+                  <a href=""><img src="assets/images/urgencia.jpg" ></a>
+                </div>
+                <div class="down-content">
+                 <!-- <div class="date">
+                    <!--<h6>Nov <span>18</span></h6>
+					</div>-->
+                  <a href=""><h4>Urgencia e Emergência</h4></a>               
+	<li class="nav-item d-flex justify-content-center">
+    <a href="#" class="flex-shrink-0 btn btn-sm px-3 me-2" style="border-radius: 30px 0 0 30px; background-color: #115270; border-color: #115270; color: #ffffff;"data-bs-toggle="modal" data-bs-target="#modalementas" data-file="urgencia.php">Saiba mais</a>
+    <a href="#" class="flex-shrink-0 btn btn-sm px-3" style="border-radius: 0 30px 30px 0; background-color: #115270; border-color: #115270; color: #ffffff; "data-bs-toggle="modal" data-bs-target="#formModalCustom">Inscreva-se</a>
+</li> 
+</ul>
+                </div>
+              </div>
+            </div>
+          <div class="col-md-6">
+              <div class="meeting-item" data-category="pos">
+                <div class="thumb">
+                  <div class="price">
+                    <span>R$220.00</span>
+                  </div>
+                 <img src="assets/images/intensiva.jpg" alt="Online Teaching">
+                </div>
+                <div class="down-content">
+                  <!--<div class="date">
+                    <h6>Nov <span>24</span></h6>
+                  </div>-->
+                  <a href=""><h4>Terapia Intensiva</h4></a>
+                
+	<li class="nav-item d-flex justify-content-center">
+    <a href="#" class="flex-shrink-0 btn btn-sm px-3 me-2" style="border-radius: 30px 0 0 30px; background-color: #115270; border-color: #115270; color: #ffffff;" data-bs-toggle="modal" data-bs-target="#modalementas" data-file="intensiva.php">Saiba mais</a>
+    <a href="#" class="flex-shrink-0 btn btn-sm px-3" style="border-radius: 0 30px 30px 0; background-color: #115270; border-color: #115270; color: #ffffff;"data-bs-toggle="modal" data-bs-target="#formModalCustom"">Inscreva-se</a>
+</li>  
+</ul>
+                </div>
+              </div>
+            </div>
+			
+		  <div class="col-md-6">
+              <div class="meeting-item" data-category="tec">
+                <div class="thumb">
+                  <div class="price">
+                    <span>R$180.00</span>
+                  </div>
+                  <a href=""><img src="assets/images/tecenferm.jpg" ></a>
+                </div>
+                <div class="down-content">
+                  <!--<div class="date">
+                <h6>Nov<span>10</span></h6>
+                  </div>-->
+                  <h4>Tecnico em enfermagem</h4>
+                  
+				  <ul class="nav justify-content-end">
+					<li class="nav-item d-flex justify-content-center">
+						<a href="" class="flex-shrink-0 btn btn-sm px-3 me-2" style="border-radius: 30px 0 0 30px; background-color: #115270; border-color: #115270; color: #ffffff;" data-bs-toggle="modal" data-bs-target="#modalementas" data-file="enfermagem.php">Saiba mais</a>
+						<a href="#" class="flex-shrink-0 btn btn-sm px-3" style="border-radius: 0 30px 30px 0; background-color: #115270; border-color: #115270; color: #ffffff;" data-bs-toggle="modal" data-bs-target="#formModalCustom"">Inscreva-se</a>
+					</li>  
+				  </ul>
+                </div>
+              </div>
+            </div>
+           <div class="col-md-6">
+              <div class="meeting-item" data-category="tec">
+                <div class="thumb">
+                  <div class="price">
+                    <span>R$180.00</span>
+                  </div>
+                  <a href="" ><img src="assets/images/radiologista.jpg" alt="Higher Education"></a>
+                </div>
+                <div class="down-content">
+                  <div class="date">
+                    <!--<h6>Nov <span>26</span></h6>-->
+                  </div>
+                  <a href=""><h4>Técnico em radiologia</h4></a>
+                 
+				  <ul class="nav justify-content-end">
+   <li class="nav-item d-flex justify-content-center">
+    <a href="#" class="flex-shrink-0 btn btn-sm px-3 me-2" style="border-radius: 30px 0 0 30px; background-color: #115270; border-color: #115270; color: #ffffff;" data-bs-toggle="modal" data-bs-target="#modalementas" data-file="radiologia.php">Saiba mais</a>
+    <a href="#" class="flex-shrink-0 btn btn-sm px-3" style="border-radius: 0 30px 30px 0; background-color: #115270; border-color: #115270; color: #ffffff;"data-bs-toggle="modal" data-bs-target="#formModalCustom">Inscreva-se</a>
+</li> 
+</ul>
+							  
+                </div>
+				
+              </div>
+            </div>
+        
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section class="apply-now" id="apply">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6 align-self-center">
+          <div class="row">
+            <div class="col-lg-12">
+              <div class="item">
+                <h3>Pós graduação</h3>
+                <p> Especialização, atualização e
+								habilidades avançadas,amplia oportunidades de carreira. Mais do que um diferencial</span>
+								é um investimento que impacta diretamente o sucesso profissional e a vida dos pacientes.</p>
+                <div class="main-button-red">
+                  <div class="scroll-to-section"><a href="" data-bs-toggle="modal" data-bs-target="#formModalCustom">Inscreva-se!</a></div>
+              </div>
+              </div>
+            </div>
+            <div class="col-lg-12">
+              <div class="item">
+                <h3>Cursos Técnicos</h3>
+                <p>Prepare-se para o futuro! Adquira habilidades práticas e esteja pronto para o mercado 
+								de trabalho em menos tempo.<span class="highlight">Preparação rápida, oportunidades reais.</span></p>.</p>
+                <div class="main-button-yellow">
+                  <div class="scroll-to-section"><a href="" data-bs-toggle="modal" data-bs-target="#formModalCustom">Inscreva-se!</a></div>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="accordions is-first-expanded">
+            <article class="accordion">
+                <div class="accordion-head">
+                    <span>Mural informativo de previsões de cursos</span>
+                    
+                </div>
+				 <div class="accordion-head">
+                    <span>Pós Graduação</span>
+                    <span class="icon">
+                        <i class="icon fa fa-chevron-right"></i>
+                    </span>
+                </div>
+                <div class="accordion-body">
+                    <div class="content">
+                        <a href=""><p>Terapia intensiva adulto é neonatal</p></a>
+						  <a href=""><p>Obstetrícia e ginecologia</p></a>
+						   <a href=""><p>Urgência e emergência </p></a>
+                    </div>
+                </div>
+            </article>
+            <article class="accordion">
+                <div class="accordion-head">
+                    <span>Cursos técnicos</span>
+                    <span class="icon">
+                        <i class="icon fa fa-chevron-right"></i>
+                    </span>
+                </div>
+                <div class="accordion-body">
+                    <div class="content">
+                      <a href=""><p>Técnico em Enfermagem</p></a>
+					  <a href=""><p>Técnico em radiologia</p></a>
+					
+                    </div>
+                </div>
+            </article>
+            <article class="accordion">
+                <div class="accordion-head">
+                    <span>Capacitações</span>
+                    <span class="icon">
+                        <i class="icon fa fa-chevron-right"></i>
+                    </span>
+                </div>
+                <div class="accordion-body">
+                    <div class="content">
+                        <p>Informações de capacitações<br><br>
+                     </p>
+                    </div>
+                </div>
+            </article>
+            <article class="accordion last-accordion">
+                <div class="accordion-head">
+                    <span>Cursos Livres</span>
+                    <span class="icon">
+                        <i class="icon fa fa-chevron-right"></i>
+                    </span>
+                </div>
+                <div class="accordion-body">
+                    <div class="content">
+                        <p>Informações de cursos livres .</p>
+                    </div>
+                </div>
+            </article>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="our-courses" id="courses">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="section-heading">
+            <h2>Oferecemos cursos de capacitação  </h2>
+          </div>
+        </div>
+        <div class="col-lg-12">
+          <div class="owl-courses-item owl-carousel">
+            <div class="item">
+              <img src="assets/images/course-01.jpg" alt="Course One">
+              <div class="down-content">
+                <h4>Terapia Intensiva </h4>
+                <div class="info">
+                  <div class="row">
+                    <div class="col-8">
+                     <ul style="position: fixed; top: 80%; right: 0; margin: 0; padding: 30; list-style: none;">
+    <li>
+        <a href="https://wa.me/+559182168659?text=Oi%20eu%20vim%20do%20site%2C%20quero%20que%20entre%20em%20contato%20meu%20interesse%20é%20em%20Terapia%20Intensiva" 
+           class="flex-shrink-0 btn btn-sm px-3" style="border-radius: 0 30px 30px 0; background-color: #115270; border-color: #115270; color: #ffffff;">
+           Mais informações
+        </a>
+    </li>
+</ul>
+
+                    </div>                    
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <img src="assets/images/course-02.jpg" alt="Course Two">
+              <div class="down-content">
+                <h4>Instrumentação cirurgica</h4>
+                <div class="info">
+                  <div class="row">
+                    <div class="col-8">
+                      <ul style="position: fixed; top: 80%; right: 0; margin: 0; padding: 30; list-style: none;">
+    <li>
+        <a href="https://wa.me/+559182168659?text=Oi%20eu%20vim%20do%20site%2C%20quero%20que%20entre%20em%20contato%20meu%20interesse%20é%20em%20Instrumentação%20Cirurgica" 
+           class="flex-shrink-0 btn btn-sm px-3"
+           style="border-radius: 0 30px 30px 0; background-color: #115270; border-color: #115270; color: #ffffff;">
+           Mais informações
+        </a>
+    </li>
+</ul>
+                    </div>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+			
+            <div class="item">
+              <img src="assets/images/course-05.jpg" alt="">
+              <div class="down-content">
+                <h4>Cuidador de idosos</h4>
+                <div class="info">
+                  <div class="row">
+                   
+                         <div class="col-8">
+ <ul style="position: fixed; top: 80%; right: 0; margin: 0; padding: 30; list-style: none;">
+    <li>
+        <a href="https://wa.me/+559182168659?text=Oi%20eu%20vim%20do%20site%2C%20quero%20que%20entre%20em%20contato%20meu%20interesse%20é%20em%20Cuidador%20de%20Idosos" 
+           class="flex-shrink-0 btn btn-sm px-3"
+           style="border-radius: 0 30px 30px 0; background-color: #115270; border-color: #115270; color: #ffffff;">
+           Mais informações
+        </a>
+    </li>
+</ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+			
+			
+            <div class="item">
+              <img src="assets/images/course-03.jpg" alt="">
+              <div class="down-content">
+                <h4>Feridas e curativos</h4>
+                <div class="info">
+                  <div class="row">
+                    <div class="col-8">
+ <ul style="position: fixed; top: 80%; right: 0; margin: 0; padding: 30; list-style: none;">
+    <li>
+        <a href="https://wa.me/+559182168659?text=Oi%20eu%20vim%20do%20site%2C%20quero%20que%20entre%20em%20contato%20meu%20interesse%20é%20em%20Feridas%20e%20curativos" 
+           class="flex-shrink-0 btn btn-sm px-3"
+           style="border-radius: 0 30px 30px 0; background-color: #115270; border-color: #115270; color: #ffffff;">
+           Mais informações
+        </a>
+    </li>
+</ul>
+                    </div>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <img src="assets/images/course-08.jpg" alt="">
+              <div class="down-content">
+                <h4>Reciclagem de enfermagem</h4>
+                <div class="info">
+                  <div class="row">
+                    <div class="col-8">
+                      <ul style="position: fixed; top: 80%; right: 0; margin: 0; padding: 30; list-style: none;">
+    <li>
+        <a href="https://wa.me/+559182168659?text=Oi%20eu%20vim%20do%20site%2C%20quero%20que%20entre%20em%20contato%20meu%20interesse%20é%20em%20Reciclagem%20Enfermagem" 
+           class="flex-shrink-0 btn btn-sm px-3"
+           style="border-radius: 0 30px 30px 0; background-color: #115270; border-color: #115270; color: #ffffff;">
+           Mais informações
+        </a>
+    </li>
+</ul>
+                    </div>
+                   
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <img src="assets/images/course-04.jpg" alt="">
+              <div class="down-content">
+                <h4>APH Socorrista </h4>
+                <div class="info">
+                  <div class="row">
+                    <div class="col-8">
+                      <ul style="position: fixed; top: 80%; right: 0; margin: 0; padding: 30; list-style: none;">
+    <li>
+        <a href="https://wa.me/+559182168659?text=Oi%20eu%20vim%20do%20site%2C%20quero%20que%20entre%20em%20contato%20meu%20interesse%20é%20em%20APH%20Socorrista" 
+           class="flex-shrink-0 btn btn-sm px-3"
+           style="border-radius: 0 30px 30px 0; background-color: #115270; border-color: #115270; color: #ffffff;">
+           Mais informações
+        </a>
+    </li>
+</ul>
+                    </div>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <img src="assets/images/course-06.jpg" alt="">
+              <div class="down-content">
+                <h4>Hemodiálise </h4>
+                <div class="info">
+                  <div class="row">
+                    <div class="col-8">
+                      <ul style="position: fixed; top: 80%; right: 0; margin: 0; padding: 30; list-style: none;">
+    <li>
+        <a href="https://wa.me/+559182168659?text=Oi%20eu%20vim%20do%20site%2C%20quero%20que%20entre%20em%20contato%20meu%20interesse%20é%20em%20Hemodiálise" 
+           class="flex-shrink-0 btn btn-sm px-3"
+           style="border-radius: 0 30px 30px 0; background-color: #115270; border-color: #115270; color: #ffffff;">
+           Mais informações
+        </a>
+    </li>
+</ul>
+                    </div>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <img src="assets/images/course-07.jpg" alt="">
+              <div class="down-content">
+                <h4>Massoterapia</h4>
+                <div class="info">
+                  <div class="row">
+                    <div class="col-8">
+                      <ul style="position: fixed; top: 80%; right: 0; margin: 0; padding: 30; list-style: none;">
+    <li>
+        <a href="https://wa.me/+559182168659?text=Oi%20eu%20vim%20do%20site%2C%20quero%20que%20entre%20em%20contato%20meu%20interesse%20é%20em%20Massoterapia" 
+           class="flex-shrink-0 btn btn-sm px-3"
+           style="border-radius: 0 30px 30px 0; background-color: #115270; border-color: #115270; color: #ffffff;">
+           Mais informações
+        </a>
+    </li>
+</ul>
+                    </div>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <img src="assets/images/course-09.jpg" alt="">
+              <div class="down-content">
+                <h4>Enfermagem do trabalho</h4>
+                <div class="info">
+                  <div class="row">
+                    <div class="col-8">
+                     <ul style="position: fixed; top: 80%; right: 0; margin: 0; padding: 30; list-style: none;">
+    <li>
+        <a href="https://wa.me/+559182168659?text=Oi%20eu%20vim%20do%20site%2C%20quero%20que%20entre%20em%20contato%20meu%20interesse%20é%20em%20Enfermagem%20do%20trabalho" 
+           class="flex-shrink-0 btn btn-sm px-3"
+           style="border-radius: 0 30px 30px 0; background-color: #115270; border-color: #115270; color: #ffffff;">
+           Mais informações
+        </a>
+    </li>
+</ul>
+                    </div>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <img src="assets/images/course-10.jpg" alt="">
+              <div class="down-content">
+                <h4>Injetáveis</h4>
+                <div class="info">
+                  <div class="row">
+                    <div class="col-8">
+                      <ul style="position: fixed; top: 80%; right: 0; margin: 0; padding: 30; list-style: none;">
+    <li>
+        <a href="https://wa.me/+559182168659?text=Oi%20eu%20vim%20do%20site%2C%20quero%20que%20entre%20em%20contato%20meu%20interesse%20é%20em%20Injetáveis" 
+           class="flex-shrink-0 btn btn-sm px-3"
+           style="border-radius: 0 30px 30px 0; background-color: #115270; border-color: #115270; color: #ffffff;">
+           Mais informações
+        </a>
+    </li>
+</ul>
+                    </div>
+                   
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <img src="assets/images/course-11.jpg" alt="">
+              <div class="down-content">
+                <h4>Suturas e retiradas de pontos </h4>
+                <div class="info">
+                  <div class="row">
+                    <div class="col-8">
+                     <ul style="position: fixed; top: 80%; right: 0; margin: 0; padding: 30; list-style: none;">
+    <li>
+        <a href="https://wa.me/+559182168659?text=Oi%20eu%20vim%20do%20site%2C%20quero%20que%20entre%20em%20contato%20meu%20interesse%20é%20em%20Suturas%20e%20retiradas%20de%20pontos" 
+           class="flex-shrink-0 btn btn-sm px-3"
+           style="border-radius: 0 30px 30px 0; background-color: #115270; border-color: #115270; color: #ffffff;">
+           Mais informações
+        </a>
+    </li>
+</ul>
+                    </div>
+                   
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <img src="assets/images/course-12.jpg" alt="">
+              <div class="down-content">
+                <h4>Cometa de exames laboratoriais</h4>
+                <div class="info">
+                  <div class="row">
+                    <div class="col-8">
+                      <ul style="position: fixed; top: 80%; right: 0; margin: 0; padding: 30; list-style: none;">
+    <li>
+        <a href="https://wa.me/+559182168659?text=Oi%20eu%20vim%20do%20site%2C%20quero%20que%20entre%20em%20contato%20meu%20interesse%20é%20em%20Cometa%20de%20exames%20laboratoriais" 
+           class="flex-shrink-0 btn btn-sm px-3"
+           style="border-radius: 0 30px 30px 0; background-color: #115270; border-color: #115270; color: #ffffff;">
+           Mais informações
+        </a>
+    </li>
+</ul>
+                    </div>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+			
+			<div class="item">
+              <img src="assets/images/course-13.jpg" alt="">
+              <div class="down-content">
+                <h4>Exame físico</h4>
+                <div class="info">
+                  <div class="row">
+                    <div class="col-8">
+                     <ul style="position: fixed; top: 80%; right: 0; margin: 0; padding: 30; list-style: none;">
+    <li>
+        <a href="https://wa.me/+559182168659?text=Oi%20eu%20vim%20do%20site%2C%20quero%20que%20entre%20em%20contato%20meu%20interesse%20é%20em%20Exame físico" 
+           class="flex-shrink-0 btn btn-sm px-3"
+           style="border-radius: 0 30px 30px 0; background-color: #115270; border-color: #115270; color: #ffffff;">
+           Mais informações
+        </a>
+    </li>
+</ul>
+                    </div>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+			
+			<div class="item">
+              <img src="assets/images/course-14.jpg" alt="">
+              <div class="down-content">
+                <h4>Ventosaterapia</h4>
+                <div class="info">
+                  <div class="row">
+                    <div class="col-8">
+                     <ul style="position: fixed; top: 80%; right: 0; margin: 0; padding: 30; list-style: none;">
+    <li>
+        <a href="https://wa.me/+559182168659?text=Oi%20eu%20vim%20do%20site%2C%20quero%20que%20entre%20em%20contato%20meu%20interesse%20é%20em%20Ventosaterapia" 
+           class="flex-shrink-0 btn btn-sm px-3"
+           style="border-radius: 0 30px 30px 0; background-color: #115270; border-color: #115270; color: #ffffff;">
+           Mais informações
+        </a>
+    </li>
+</ul>
+                    </div>
+                   
+                  </div>
+                </div>
+              </div>
+            </div>
+			<div class="item">
+              <img src="assets/images/course-15.jpg" alt="">
+              <div class="down-content">
+                <h4>Needling</h4>
+                <div class="info">
+                  <div class="row">
+                    <div class="col-8">
+                       <ul style="position: fixed; top: 80%; right: 0; margin: 0; padding: 30; list-style: none;">
+    <li>
+        <a href="https://wa.me/+559182168659?text=Oi%20eu%20vim%20do%20site%2C%20quero%20que%20entre%20em%20contato%20meu%20interesse%20é%20em%20Needling" 
+           class="flex-shrink-0 btn btn-sm px-3"
+           style="border-radius: 0 30px 30px 0; background-color: #115270; border-color: #115270; color: #ffffff;">
+           Mais informações
+        </a>
+    </li>
+</ul>
+                    </div>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <section class="our-facts">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="row">
+            <div class="col-lg-12">
+              <h2>Nossos resultados</h2>
+            </div>
+            <div class="col-lg-6">
+              <div class="row">
+                <div class="col-12">
+                  <div class="count-area-content">
+                    <div class="count-digit">600</div>
+                    <div class="count-title">Histórias de sucesso!!</div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="count-area-content">
+                    <div class="count-digit">30</div>
+                    <div class="count-title">Profissionais envolvidos</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="row">
+                <div class="col-12">
+                  <div class="count-area-content new-students">
+                    <div class="count-digit">300</div>
+                    <div class="count-title">Novos alunos</div>
+                  </div>
+                </div> 
+                <div class="col-12">
+                  <div class="count-area-content">
+                    <div class="count-digit">2</div>
+                    <div class="count-title">anos de muita doação</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div> 
+        <div class="col-lg-6 align-self-center">
+          <div class="video">
+            <a href="assets/aguardando.mp4" target="_blank"><img src="assets/images/aguardando.png" alt=""></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  
+  
+  
+
+  <section class="contact-us" id="contact">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-9 align-self-center">
+          <div class="row">
+            <div class="col-lg-12">
+              <form id="contact" action="" method="post">
+                <div class="row">
+                  <div class="col-lg-12">
+                    <h2>Estamos lhe aguardando</h2>
+                  </div>
+               <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15955.231019486197!2d-47.9282748!3d-1.2895924!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x92a5af47f9272a23%3A0x1cadd69ad92dc06c!2sINSTITUTO%20BRUNO%20GASPAR!5e0!3m2!1spt-BR!2sbr!4v1731027244816!5m2!1spt-BR!2sbr" width="400" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                  <div class="col-lg-12">
+                    <fieldset>
+                      <a href="https://wa.me/+559182168659?text=Oi%20eu%20vim%20do%20site%2C%20quero%20que%20entre%20em%20contato" title="Fale conosco direto no whatsapp">Fale conosco</a>
+                    </fieldset>
+                  </div>
+                </div>
+              </form>
+			  
+			  
+            </div>
+          </div>
+        </div>
+		
+		
+		
+        <div class="col-lg-3">
+          <div class="right-info" style="background-color: #115270;">
+            <ul>
+              <li>
+                <h6>Chame no Whatsapp</h6>
+				
+               <a href="https://wa.me/+559182168659?text=Oi%20eu%20vim%20do%20site%2C%20quero%20que%20entre%20em%20contato" class="image-link"> <span><i class="bi bi-whatsapp"></i>(91)98216-8659</span>
+			   
+				</li>
+				
+				
+				
+        
+              <li>
+                <h6>Email </h6>
+                <span>brunogaspar@gmail.com</span>
+              </li>
+              <li>
+                <h6>Endereço</h6>
+                <span>Av. Comandante  Assis 2136 A - Estrela</br>
+Castanhal PA</span>
+              </li>
+              
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer">
+      <p>Copyright © 2024 CustOffice Todos os direitos reservados. 
+          <br>
+          Design: <a href="" target="_parent" >CustOffice</a>
+          <br>
+          
+        </p>
+    </div>
+  </section>
+
+<!--Botão floating---------------->
+
+  <a href="https://wa.me/+559182168659?text=Oi%20eu%20vim%20do%20site%2C%20quero%20que%20entre%20em%20contato" class="floating-button">
+    <img src="assets/images/whats.png" width="15"> <!-- Tamanho da imagem reduzido -->
+  </a>
+
+<!-- Modal Informações carros chefes -->
+<div class="modal fade" id="modalementas" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable" style="max-width: 98vw;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="staticBackdropLabel">Informações do Curso</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    
+            <div class="modal-footer">               
+                <button type="button" class="btn btn-primary" style="border-radius: 30px 0 0 30px; background-color: #115270; border-color: #115270; color: #ffffff;">Inscreva-se</button>
+				 <button type="button" class="btn btn-danger" style="border-radius: 0 30px 30px 0;" data-bs-dismiss="modal">Fechar</button>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+</div>
+
+<!-- Modal inscrição -->
+<div class="modal fade" id="formModal" tabindex="-1" aria-labelledby="formModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="formModalLabel">Inscrições</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <!-- Formulário dentro do modal -->
+                <form id="cadastroForm">
+                    <div class="mb-3">
+                        <label for="datareg" class="form-label">Data de Registro</label>
+                        <input type="date" class="form-control" id="datareg" name="datareg" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="nome" class="form-label">Nome</label>
+                        <input type="text" class="form-control" id="nome" name="nome" placeholder="Seu Nome" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="fone" class="form-label">Telefone</label>
+                        <input type="tel" class="form-control" id="fone" name="fone" placeholder="(XX) XXXXX-XXXX" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="curso" class="form-label">Curso</label>
+                        <input type="text" class="form-control" id="curso" name="curso" placeholder="Curso de Interesse" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="mensagem" class="form-label">Mensagem</label>
+                        <textarea class="form-control" id="mensagem" name="mensagem" rows="3" placeholder="Escreva sua mensagem"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* CSS personalizado para o modal */
+    #modalementas .modal-body {
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+    #modalementas .down-content p {
+        text-align: justify;
+        margin-bottom: 1rem;
+    }
+	
+	#modalementas .down-content .card-flex p {
+        text-align: justify;
+       
+    }
+	
+	
+    #modalementas .disciplinas h6 {
+        margin-top: 1.5rem;
+    }
+	
+	/* Ajuste para modal ocupar 100% da largura em dispositivos menores */
+  @media (max-width: 768px) {
+    #modalementas .modal-dialog {
+      width: 100%;
+      max-width: 100%;
+      margin: 0;
+    }
+  }
+</style>
+
+
+
+<!-- Bootstrap 5.3 Script de exemplo -->
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+<!--<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>-->
+
+
+  <!-- Scripts -->
+  <!-- Bootstrap core JavaScript -->
+    <script src="vendor/jquery/jquery.min.js"></script>
+  
+
+    <script src="assets/js/isotope.min.js"></script>
+    <script src="assets/js/owl-carousel.js"></script>
+    <script src="assets/js/lightbox.js"></script>
+    <script src="assets/js/tabs.js"></script>
+    <script src="assets/js/video.js"></script>
+    <script src="assets/js/slick-slider.js"></script>
+    <script src="assets/js/custom.js"></script>
+    <script>
+        //according to loftblog tut
+        $('.nav li:first').addClass('active');
+
+        var showSection = function showSection(section, isAnimate) {
+          var
+          direction = section.replace(/#/, ''),
+          reqSection = $('.section').filter('[data-section="' + direction + '"]'),
+          reqSectionPos = reqSection.offset().top - 0;
+
+          if (isAnimate) {
+            $('body, html').animate({
+              scrollTop: reqSectionPos },
+            800);
+          } else {
+            $('body, html').scrollTop(reqSectionPos);
+          }
+
+        };
+
+        var checkSection = function checkSection() {
+          $('.section').each(function () {
+            var
+            $this = $(this),
+            topEdge = $this.offset().top - 80,
+            bottomEdge = topEdge + $this.height(),
+            wScroll = $(window).scrollTop();
+            if (topEdge < wScroll && bottomEdge > wScroll) {
+              var
+              currentId = $this.data('section'),
+              reqLink = $('a').filter('[href*=\\#' + currentId + ']');
+              reqLink.closest('li').addClass('active').
+              siblings().removeClass('active');
+            }
+          });
+        };
+
+        $('.main-menu, .responsive-menu, .scroll-to-section').on('click', 'a', function (e) {
+          e.preventDefault();
+          showSection($(this).attr('href'), true);
+        });
+
+        $(window).scroll(function () {
+          checkSection();
+        });
+    </script>
+
+
+<script>
+  // Seleciona todos os botões de filtro
+  const filterButtons = document.querySelectorAll('.filter-btn');
+
+  // Adiciona evento de clique a cada botão
+  filterButtons.forEach(button => {
+    button.addEventListener('click', function(event) {
+      event.preventDefault(); // Previne o comportamento padrão do link
+      
+      const category = this.getAttribute('data-filter');
+      
+      // Seleciona todos os itens de curso
+      const courses = document.querySelectorAll('.meeting-item');
+      
+      courses.forEach(course => {
+        // Exibe ou oculta os cursos com base na categoria selecionada
+        if (category === 'all' || course.getAttribute('data-category') === category) {
+          course.classList.remove('d-none'); // Exibe o curso, alinhando automaticamente
+        } else {
+          course.classList.add('d-none'); // Oculta o curso
+        }
+      });
+    });
+  });
+</script>
+
+<script>
+    // Função para abrir o modal
+    function openModal() {
+        document.getElementById('modal').style.display = 'flex';
+    }
+
+    // Função para fechar o modal
+    function closeModal() {
+        document.getElementById('modal').style.display = 'none';
+    }
+
+    // Função para abrir e fechar o modal a cada 5 minutos (300000 ms)
+    function startModalCycle() {
+        openModal(); // Abre o modal pela primeira vez
+        setInterval(function() {
+            openModal();
+            setTimeout(closeModal, 5000); // Fecha o modal após 5 segundos
+        }, 300000); // Reabre o modal a cada 5 minutos
+    }
+
+    // Inicia o ciclo do modal quando a página carregar
+    window.onload = startModalCycle;
+</script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const modalElement = document.getElementById('modalementas');
+
+    modalElement.addEventListener('show.bs.modal', function (event) {
+      // Obtém o botão que acionou o modal
+      const button = event.relatedTarget;
+      
+      // Obtém o caminho do arquivo PHP do atributo data-file do botão
+      const filePath = button.getAttribute('data-file');
+
+      // Obtém o corpo do modal onde o conteúdo será inserido
+      const modalBody = modalElement.querySelector('.modal-body .row');
+
+      // Limpa o conteúdo anterior e insere o texto de carregamento
+      modalBody.innerHTML = 'Carregando...';
+
+      // Carrega o conteúdo do arquivo PHP usando fetch()
+      fetch(filePath)
+        .then(response => {
+          if (!response.ok) {
+            throw new Error('Erro ao carregar o conteúdo: ' + response.statusText);
+          }
+          return response.text();
+        })
+        .then(data => {
+          // Insere o conteúdo PHP carregado no modal
+          modalBody.innerHTML = data;
+        })
+        .catch(error => {
+          modalBody.innerHTML = 'Erro ao carregar o conteúdo.';
+          console.error('Erro:', error);
+        });
+    });
+  });
+</script>
+
+<!-- Button trigger modal -->
+<style>
+    /* Estilo compacto e moderno para o segundo modal */
+    .custom-modal .modal-content {
+        max-width: 690px;
+        padding: 1.5rem;
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+    .custom-modal .modal-title {
+        color: #0d4f91;
+        font-size: 1.25rem;
+        margin-bottom: 0.5rem;
+    }
+    .custom-modal .modal-body {
+        padding: 1rem;
+        background: #f8f9fa;
+        font-size: 0.95rem;
+        color: #333;
+    }
+    .custom-modal .btn-custom {
+        background: #0d4f91;
+        color: #fff;
+        border: none;
+        padding: 0.5rem 1rem;
+        border-radius: 4px;
+        transition: background 0.3s ease;
+    }
+    .custom-modal .btn-custom:hover {
+        background: #6298d1;
+    }
+    .custom-modal .form-label {
+        color: #555;
+        font-size: 0.9rem;
+        margin-bottom: 0.25rem;
+    }
+</style>
+
+
+
+<!-- Modal Inscrição -->
+<div class="modal fade" id="formModalCustom" tabindex="-1" aria-labelledby="formModalCustomLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content border-0 shadow rounded-4">
+      <div class="modal-header bg-light border-0 rounded-top-4 px-4 pt-4">
+        <h5 class="modal-title" id="formModalCustomLabel">Contato com o IBG</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+      </div>
+      <div class="modal-body px-4 py-3">
+        <form id="cadastroFormCustom" method="POST" action="processa_inscricao.php" autocomplete="off">
+          <div class="mb-3">
+            <label for="nomeCustom" class="form-label text-start d-block">Nome</label>
+            <input type="text" class="form-control" id="nomeCustom" name="nome" placeholder="Seu nome completo" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="cursoCustom" class="form-label text-start d-block">Curso</label>
+           <input type="text" class ="form-control" id="cursoEscolhido" name="cursoescolhido" value="" >
+          </div>
+
+          <div class="mb-3">
+            <label for="foneCustom" class="form-label text-start d-block">Contato</label>
+            <input type="tel" class="form-control" id="foneCustom" name="fone" placeholder="Whatsapp ou e-mail" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="mensagemCustom" class="form-label text-start d-block">Mensagem</label>
+            <textarea class="form-control" id="mensagemCustom" name="mensagem" rows="3" placeholder="Escreva sua mensagem"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary w-100">Enviar</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var formModal = document.getElementById('formModalCustom');
+
+  formModal.addEventListener('show.bs.modal', function (event) {
+    var button = event.relatedTarget;
+    var cursoEscolhido = button.getAttribute('data-cursoescolhido');
+
+    // Campo oculto
+    var inputCurso = formModal.querySelector('#cursoEscolhido');
+    if (inputCurso) {
+      inputCurso.value = cursoEscolhido || '';
+    }
+
+    // (Opcional) Selecionar no <select> também, se desejar preencher a lista
+    var select = formModal.querySelector('#cursoCustom');
+    if (select) {
+      for (let i = 0; i < select.options.length; i++) {
+        if (select.options[i].text.trim() === cursoEscolhido) {
+          select.selectedIndex = i;
+          break;
+        }
+      }
+    }
+  });
+});
+</script>
+
+
+</body>
+</html>

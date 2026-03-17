@@ -1,0 +1,30 @@
+Número recebido: 5197153475
+Linhas retornadas: 1
+
+Número recebido: 4891952333
+Linhas retornadas: 0
+
+Número recebido: 5197153475
+Linhas retornadas: 1
+
+Número recebido: 5197153475
+Linhas retornadas: 1
+
+Número recebido: 5197153475
+Linhas retornadas: 1
+
+Número recebido: 9391491133
+Linhas retornadas: 0
+
+Número recebido: 9391491133
+Linhas retornadas: 0
+
+Número recebido: 5197153475
+Linhas retornadas: 1
+
+Número recebido: 5197153475
+Linhas retornadas: 1
+
+Número recebido: 5197153475
+Linhas retornadas: 1
+

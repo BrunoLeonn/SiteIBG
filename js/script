@@ -1,0 +1,49 @@
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    let calendarEl = document.getElementById('calendar');
+    let calendar = new FullCalendar.Calendar(calendarEl, {
+        initialView: 'dayGridMonth',
+        editable: true,
+        events: 'api/eventos.php', // URL para buscar eventos do banco de dados
+        eventColor: '#378006', // Cor padrão
+        eventClick: function(info) {
+            exibirDetalhes(info.event);
+        },
+        eventDrop: function(info) {
+            atualizarEvento(info.event);
+        }
+    });
+    calendar.render();
+});
+
+function exibirDetalhes(evento) {
+    document.getElementById('detalheTitulo').textContent = evento.title;
+    document.getElementById('detalheDisciplina').textContent = evento.extendedProps.disciplina;
+    document.getElementById('detalheConteudo').textContent = evento.extendedProps.conteudo;
+    document.getElementById('detalheMateriais').textContent = evento.extendedProps.materiais;
+    document.getElementById('detalheObservacoes').textContent = evento.extendedProps.observacoes;
+    $('#modalDetalhes').modal('show');
+}
+
+function compartilharComAlunos() {
+    alert("O calendário foi compartilhado com os alunos.");
+}
+
+function atualizarEvento(evento) {
+    $.ajax({
+        url: 'api/eventos.php',
+        method: 'POST',
+        data: {
+            id: evento.id,
+            start: evento.start.toISOString(),
+            end: evento.end ? evento.end.toISOString() : null
+        },
+        success: function() {
+            alert('Evento atualizado com sucesso.');
+        },
+        error: function() {
+            alert('Erro ao atualizar evento.');
+        }
+    });
+}
+</script>

@@ -1,0 +1,18 @@
+.fc-event {
+    font-weight: bold;
+}
+
+.fc-event.disciplina-matematica {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.fc-event.disciplina-historia {
+    background-color: #28a745;
+    border-color: #28a745;
+}
+
+.fc-event.disciplina-ciencias {
+    background-color: #ffc107;
+    border-color: #ffc107;
+}

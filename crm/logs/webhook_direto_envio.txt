@@ -1,0 +1,30 @@
+2025-11-01 11:27:43 [HTTP 0]
+{"to":"5551997153475","body":"Olá, *Teste*! 👋 Seja bem-vindo ao Instituto Bruno Gaspar.\n\nEscolha uma opção:\n💰 *Financeiro*\n📝 *Notas*\n📄 *Declarações*\n💬 *Atendente*"}
+Resposta: [sem resposta]
+Erro: Failed to connect to localhost port 3000: Connection refused
+
+2025-11-01 11:28:08 [HTTP 0]
+{"to":"5593991491133","body":"👋 Olá! Não encontramos seu cadastro.\nPor favor, envie seu *nome completo* para iniciarmos o atendimento."}
+Resposta: [sem resposta]
+Erro: Failed to connect to localhost port 3000: Connection refused
+
+2025-11-01 11:28:09 [HTTP 0]
+{"to":"5593991491133","body":"👋 Olá! Não encontramos seu cadastro.\nPor favor, envie seu *nome completo* para iniciarmos o atendimento."}
+Resposta: [sem resposta]
+Erro: Failed to connect to localhost port 3000: Connection refused
+
+2025-11-01 11:47:50 [HTTP 0]
+{"to":"5551997153475","body":"Olá, *Teste*! 👋 Seja bem-vindo ao Instituto Bruno Gaspar.\n\nEscolha uma opção:\n💰 *Financeiro*\n📝 *Notas*\n📄 *Declarações*\n💬 *Atendente*"}
+Resposta: [sem resposta]
+Erro: Failed to connect to localhost port 3000: Connection refused
+
+2025-11-01 11:52:22 [HTTP 0]
+{"to":"5551997153475","body":"Olá, *Teste*! 👋 Seja bem-vindo ao Instituto Bruno Gaspar.\n\nEscolha uma opção:\n💰 *Financeiro*\n📝 *Notas*\n📄 *Declarações*\n💬 *Atendente*"}
+Resposta: [sem resposta]
+Erro: Failed to connect to localhost port 3000: Connection refused
+
+2025-11-01 12:03:46 [HTTP 0]
+{"to":"5551997153475","body":"Olá, *Teste*! 👋 Seja bem-vindo ao Instituto Bruno Gaspar.\n\nEscolha uma opção:\n💰 *Financeiro*\n📝 *Notas*\n📄 *Declarações*\n💬 *Atendente*"}
+Resposta: [sem resposta]
+Erro: Failed to connect to localhost port 3000: Connection refused
+

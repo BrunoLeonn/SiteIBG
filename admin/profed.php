@@ -1,0 +1,606 @@
+<?php
+session_start();
+include '../include.php';
+
+// Filtra e obtém os dados do formulário
+$usuario = $_SESSION['usuario'];
+
+// Verifica se os dados foram recebidos
+if (!$usuario) {
+    die('Usuário ou senha não informados.');
+}
+
+$idprof = $_POST['idprof'];
+
+
+?>
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Professores cadastrados</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+    <!-- Custom fonts for this template -->
+    <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+    <link
+        href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i"
+        rel="stylesheet">
+    <!-- Custom styles for this template -->
+    <link href="css/sb-admin-2.min.css" rel="stylesheet">
+    <!-- Custom styles for this page -->
+    <link href="vendor/datatables/dataTables.bootstrap4.min.css" rel="stylesheet">
+</head>
+<body id="page-top">
+
+    <!-- Page Wrapper -->
+    <div id="wrapper">
+
+        <!-- Sidebar -->
+        <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
+
+            <!-- Sidebar - Brand -->
+           <a class="sidebar-brand d-flex align-items-center justify-content-center" href="prof.php">                
+                <i class="fas fa-step-backward fa-sm fa-fw mr-2 text-gray-400" title="Retorne"></i>
+				<div class="sidebar-brand-text mx-3">Edição de cadastro</div>
+            </a> 
+				
+
+            <!-- Divider -->
+            <hr class="sidebar-divider d-none d-md-block">
+
+            <!-- Sidebar Toggler (Sidebar) -->
+            <div class="text-center d-none d-md-inline">
+               <button class="rounded-circle border-0" id="sidebarToggle" title="Retorna ao painel"></button>
+            </div>		
+
+        </ul>
+	
+        <!-- End of Sidebar -->
+
+        <!-- Content Wrapper -->
+        <div id="content-wrapper" class="d-flex flex-column">
+
+            <!-- Main Content -->
+            <div id="content">
+
+                <!-- Topbar -->
+                <nav class="navbar navbar-expand navbar-light bg-white topbar mb-4 static-top shadow">
+				
+
+    <?php
+        if (!$conn) {
+    die("Conexão falhou: " . mysqli_connect_error());
+}
+
+// Definir charset para a conexão MySQL
+mysqli_set_charset($conn, "utf8");
+
+
+// Consulta para buscar registros
+$sqlbusca = "SELECT * FROM professores Where idprof = '$idprof' ";
+$resultbusca = mysqli_query($conn, $sqlbusca);?>                       
+
+                    <!-- Topbar Navbar -->
+                    <ul class="navbar-nav ml-auto">                        
+                        <div class="topbar-divider d-none d-sm-block"></div>
+                        <!-- Nav Item - User Information -->
+                        <li class="nav-item dropdown no-arrow">
+                            <a class="nav-link dropdown-toggle" href="#" id="userDropdown" role="button"
+                                data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                <span class="mr-2 d-none d-lg-inline text-gray-600 small"><?php echo $usuario; ?></span>
+                                <img class="img-profile rounded-circle"
+                                    src="img/undraw_profile.svg">
+                            </a>
+                            <!-- Dropdown - User Information -->
+                            <div class="dropdown-menu dropdown-menu-right shadow animated--grow-in"
+                                aria-labelledby="userDropdown">
+                                <a class="dropdown-item" href="#">
+                                    <i class="fas fa-user fa-sm fa-fw mr-2 text-gray-400"></i>
+                                   Retornar ao painel
+                                </a>                                
+                                
+                                <div class="dropdown-divider"></div>
+                                <a class="dropdown-item" href="#">
+                                    <i class="fas fa-sign-out-alt fa-sm fa-fw mr-2 text-gray-400"></i>
+                                    Logout
+                                </a>
+                            </div>
+                        </li>
+
+                    </ul>
+
+                </nav>
+                <!-- End of Topbar -->
+
+                <!-- Begin Page Content -->
+             <div class="container-fluid">
+    <!-- Card -->
+    <div class="card shadow mb-4">
+        <div class="card-header py-3 d-flex justify-content-between align-items-center">
+            <h6 class="m-0 font-weight-bold text-primary">Edição de Cadastro</h6>
+        </div>
+
+        <div class="card-body">
+            <?php while ($row = mysqli_fetch_assoc($resultbusca)) {
+                $idprof = $row['idprof'];
+                $nomeprof = $row['nomeprof'];
+                $emailprof = $row['emailprof'];
+                $foneprof = $row['foneprof'];
+                $turma = $row['turma'];
+                $est = $row['estado'];
+                $rg = $row['rg'];
+                $nasc = $row['nasc'];
+                $end = $row['end'];
+                $cidade = $row['cidade'];
+                $bairro = $row['bairro'];
+                $cep = $row['cep'];
+                $cpf = $row['cpf'];
+            ?>
+
+            <!-- Formulário -->
+            <form class="row g-3" method="POST" action="processa_atualiza_prof.php">
+                <input type="hidden" name="idprof" value="<?php echo $idprof; ?>">
+
+                <!-- Nome -->
+                <div class="col-md-8">
+                    <label for="nomeprof" class="form-label">Nome</label>
+                    <input type="text" class="form-control" id="nomeprof" name="nomeprof" value="<?php echo $nomeprof; ?>" required>
+                </div>
+
+                <!-- CPF -->
+                <div class="col-md-4">
+                    <label for="cpf" class="form-label">CPF</label>
+                    <input type="text" class="form-control" id="cpf" name="cpf" value="<?php echo $cpf; ?>" >
+                </div>
+
+                <!-- RG -->
+                <div class="col-md-4">
+                    <label for="rg" class="form-label">RG</label>
+                    <input type="text" class="form-control" id="rg" name="rg" value="<?php echo $rg; ?>">
+                </div>
+
+                <!-- Data de Nascimento -->
+                <div class="col-md-4">
+                    <label for="nascimento" class="form-label">Nascimento</label>
+                    <input type="date" class="form-control" id="nascimento" name="nasc" value="<?php echo $nasc; ?>">
+                </div>
+
+                <!-- Endereço -->
+                <div class="col-md-8">
+                    <label for="endereco" class="form-label">Endereço</label>
+                    <input type="text" class="form-control" id="endereco" name="endereco" value="<?php echo $end; ?>">
+                </div>
+
+                <!-- Bairro -->
+                <div class="col-md-4">
+                    <label for="bairro" class="form-label">Bairro</label>
+                    <input type="text" class="form-control" id="bairro" name="bairro" value="<?php echo $bairro; ?>">
+                </div>
+
+                <!-- Cidade -->
+                <div class="col-md-6">
+                    <label for="cidade" class="form-label">Cidade</label>
+                    <input type="text" class="form-control" id="cidade" name="cidade" value="<?php echo $cidade; ?>">
+                </div>
+
+                <!-- Estado -->
+                <div class="col-md-4">
+                    <label for="estado" class="form-label">Estado</label>
+                    <select id="estado" name="estado" class="form-select">
+                        <option value="<?php echo $est; ?>" selected><?php echo $est; ?></option>
+                        <option>PA</option>
+                        <option>MA</option>
+                        <option>AC</option>
+                        <option>AM</option>
+                        <option>RR</option>
+                    </select>
+                </div>
+
+                <!-- CEP -->
+                <div class="col-md-3">
+                    <label for="cep" class="form-label">CEP</label>
+                    <input type="text" class="form-control" id="cep" name="cep" value="<?php echo $cep; ?>">
+                </div>
+
+                <!-- Email -->
+                <div class="col-md-5">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" name="emailprof" value="<?php echo $emailprof; ?>">
+                </div>
+
+                <!-- Telefone -->
+                <div class="col-md-4">
+                    <label for="fone" class="form-label">Fone</label>
+                    <input type="text" class="form-control" id="fone" name="foneprof" value="<?php echo $foneprof; ?>">
+                </div>
+
+                <!-- Botões -->
+                <div class="modal-footer">
+                    <button type="submit" class="btn btn-primary">Salvar</button>
+                    <a href="prof.php" class="btn btn-secondary">Fechar</a>
+                </div>
+            </form>
+            <?php } ?>
+        </div>
+    </div>
+</div>
+
+
+            <!-- Footer -->
+            <footer class="sticky-footer bg-white">
+                <div class="container my-auto">
+                    <div class="copyright text-center my-auto">
+                        <span>Copyright &copy;  2025</span>
+                    </div>
+                </div>
+            </footer>
+            <!-- End of Footer -->
+
+        </div>
+        <!-- End of Content Wrapper -->
+
+    </div>
+    <!-- End of Page Wrapper -->
+
+    <!-- Scroll to Top Button-->
+    <a class="scroll-to-top rounded" href="#page-top">
+        <i class="fas fa-angle-up"></i>
+    </a>    
+	
+
+
+
+<!--final do cadastro de professores-->
+
+<!-- Modal -->
+
+<div class="modal fade" id="addcurso" tabindex="-1" aria-labelledby="meuModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="meuModalLabel">Associar Professor ao Curso</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form id="formCurso" action="processa_prof_cursos.php" method="post">
+                    <input type="hidden" id="idprof" name="idprof" value="">
+
+                    <div id="cursoContainer">
+                        <div class="curso-item">
+                            <label for="curso" class="form-label">Curso escolhido</label>
+                            <select name="curso[]" class="form-control" onchange="atualizarNomeCurso(this)">
+                                <option selected>Selecione...</option>
+                                <?php 
+                                include '../include.php'; 
+                                $sql = "SELECT * FROM cursos ORDER BY nomecurso";
+                                $res = mysqli_query($conn, $sql);
+                                while ($row = mysqli_fetch_assoc($res)) {
+									
+									$nomecurso = $row['idcurso'];
+									$nomecurso = $row['nomecurso'];
+                                    echo '<option value="' . $row['idcurso'] . '" data-nomecurso="' . utf8_encode($nomecurso) . '">' . utf8_encode($nomecurso) . '</option>';
+                                }
+                                ?>
+                            </select>
+                            <input type="hidden" name="nomecurso[]" value="">
+                        </div>
+                    </div>
+
+                    <button type="button" class="btn btn-primary mt-3" id="adicionarCurso">Adicionar Curso</button>
+
+                    <div class="modal-footer">
+                        <button type="submit" class="btn btn-success">Salvar</button>
+                        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Fechar</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function atualizarNomeCurso(selectElement) {
+        let selectedOption = selectElement.options[selectElement.selectedIndex];
+        let nomeCurso = selectedOption.getAttribute("data-nomecurso");
+        let hiddenInput = selectElement.parentElement.querySelector('input[type="hidden"]');
+        hiddenInput.value = nomeCurso || '';
+    }
+
+    document.getElementById('adicionarCurso').addEventListener('click', function() {
+        let container = document.getElementById('cursoContainer');
+        let newField = document.createElement('div');
+        newField.classList.add('curso-item', 'mt-2');
+        newField.innerHTML = `
+            <label for="curso" class="form-label">Curso escolhido</label>
+            <select name="curso[]" class="form-control" onchange="atualizarNomeCurso(this)">
+                <option selected>Selecione...</option>
+                <?php 
+                $res = mysqli_query($conn, "SELECT * FROM cursos ORDER BY nomecurso");
+                while ($row = mysqli_fetch_assoc($res)) {
+                    echo '<option value="' . $row['idcurso'] . '" data-nomecurso="' . $row['nomecurso'] . '">' . $row['nomecurso'] . '</option>';
+                }
+                ?>
+            </select>
+            <input type="hidden" name="nomecurso[]" value="">
+        `;
+        container.appendChild(newField);
+    });
+</script>
+
+<style>
+        .modal-header {
+            background-color: #836FFF; /* Azul-marinho */
+            color: #fff;
+        }
+        .modal-body {
+            background-color: #f5f5f5; /* Cinza-claro */
+        }
+        
+        .form-label {
+            color: #191970; 
+        }
+        .form-control {
+            border-radius: 8px;
+        }
+    </style>
+
+<!--Inicio cadastro de turmas -->
+
+<div class="modal fade" id="addturma" tabindex="-1" aria-labelledby="meuModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="meuModalLabel">Associar turmas</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form id="formCurso" action="processa_prof_turmas.php" method="post">
+                    <input type="hidden" id="idprofturma" name="idprof" value="">
+
+                    <div id="cursoContainer">
+                        <div class="turma-item">
+                            <label for="turma" class="form-label">Turmas</label>
+                            <select name="turma[]" class="form-control" onchange="atualizarNomeTurma(this)" multiple >
+                                <option selected>Selecione...</option>
+                                <?php 
+                                include '../include.php'; 
+                                $sql = "SELECT * FROM turmas ORDER BY nometurma";
+                                $res = mysqli_query($conn, $sql);
+                                while ($row = mysqli_fetch_assoc($res)) {
+                                    echo utf8_encode ('<option value="' . $row['idturma'] . '" data-nometurma="' . $row['nometurma'] . '">' . $row['nometurma'] . '</option>' );
+                                }
+                                ?>
+                            </select>
+                            <input type="hidden" name="nometurma[]" value="">
+							
+							
+                        </div>
+                    </div>
+
+                    <!--<button type="button" class="btn btn-primary mt-3" id="adicionarTurma">Adicionar Turma</button>-->
+
+                    <div class="modal-footer">
+                        <button type="submit" class="btn btn-success">Salvar</button>
+                        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Fechar</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!--Modal de cadastro de login dos professores-->
+
+
+<!-- Modal -->
+<style>
+    /* Ajustar a largura do modal */
+	#loginprof
+    .modal-dialog {
+        max-width: 400px; /* Define a largura máxima do modal */
+        margin: auto; /* Centraliza o modal */
+    }
+
+
+</style>
+
+<div class="modal fade" id="loginprof" tabindex="-1" aria-labelledby="cadastroProfessorLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="cadastroProfessorLabel">Login do Professor</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+            </div>
+            <div class="modal-body">
+                <form method="post" action="processa_loginprof.php" autocomplete="off">
+                    <!-- Campo oculto para armazenar o ID do professor -->
+                    <input type="hidden" id="idproflog" name="idprof">
+                    
+                    <div class="mb-3">
+                        <label for="usuario" class="form-label">Usuário:</label>
+                        <input type="text" id="usuario" name="usuario" class="form-control" required>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="senha" class="form-label">Senha:</label>
+                        <input type="password" id="senha" name="senha" class="form-control" required>
+                    </div>
+
+                    <!-- Rodapé do modal para centralizar o botão -->
+                    <div class="modal-footer">
+				
+					<ul class="nav justify-content-end">
+					<li class="nav-item">
+                        <button type="submit" class="btn btn-primary btn-sm">Cadastrar</button>
+						</li>
+						</ul>
+                    </div>
+					</div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--final do cadastro de turmas --->
+
+    <!-- Bootstrap core JavaScript-->
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Core plugin JavaScript-->
+    <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
+
+    <!-- Custom scripts for all pages-->
+    <script src="js/sb-admin-2.min.js"></script>
+
+    <!-- Page level plugins -->
+    <script src="vendor/datatables/jquery.dataTables.min.js"></script>
+    <script src="vendor/datatables/dataTables.bootstrap4.min.js"></script>
+
+    <!-- Page level custom scripts 
+    <script src="js/demo/datatables-demo.js"></script> -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    var modal = document.getElementById("loginprof");
+    modal.addEventListener("show.bs.modal", function (event) {
+        // Botão que acionou o modal
+        var button = event.relatedTarget;
+        
+        // Pegar o valor do atributo data-idprof
+        var idproflog = button.getAttribute("data-idproflog");
+        
+        // Definir o valor do input dentro do modal
+        document.getElementById("idproflog").value = idproflog;
+    });
+});
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    var modal = document.getElementById('addturma');
+    
+    modal.addEventListener('show.bs.modal', function(event) {
+        var button = event.relatedTarget; // Botão que acionou o modal
+        var idprof = button.getAttribute('data-idprofturma'); // Pega o ID do professor
+
+        // Define o valor no campo hidden dentro do modal
+        document.getElementById('idprofturma').value = idprof;
+    });
+});
+</script>
+
+
+<script>
+function atualizarNomeTurma(selectElement) {
+    // Captura o elemento de input correspondente
+    var inputNomeTurma = selectElement.parentElement.querySelector('input[name="nometurma[]"]');
+
+    // Obtém as opções selecionadas
+    var turmasSelecionadas = Array.from(selectElement.selectedOptions).map(option => option.getAttribute("data-nometurma"));
+
+    // Atualiza o valor do input com os nomes das turmas selecionadas (separados por vírgula)
+    inputNomeTurma.value = turmasSelecionadas.join(", ");
+}
+
+</script>
+
+	<script>
+document.addEventListener('DOMContentLoaded', function () {
+    document.getElementById('searchInput').addEventListener('input', function () {
+        const searchValue = this.value.toLowerCase();
+        const tableRows = document.querySelectorAll('#dataTable tbody tr');
+
+        tableRows.forEach(row => {
+            const descriptionElement = row.querySelector('.prof-description');
+            if (descriptionElement) {
+                const description = descriptionElement.textContent.toLowerCase();
+                row.style.display = description.includes(searchValue) ? '' : 'none';
+            }
+        });
+    });
+});
+</script>
+
+<script>
+  // Capturar o evento de tecla pressionada
+  document.addEventListener("keydown", function(event) {
+    if (event.key === "Enter") {
+      event.preventDefault(); // Impede a ação padrão (envio do formulário)
+    }
+  });
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    var addCursoModal = document.getElementById("addcurso");
+
+    addCursoModal.addEventListener("show.bs.modal", function (event) {
+        var button = event.relatedTarget; // Botão que acionou o modal
+        var idprof = button.getAttribute("data-idprof"); // Obtém o idprof do botão
+
+        // Define o valor do campo no modal
+        document.getElementById("idprof").value = idprof;
+    });
+});
+</script>
+
+<script>
+
+    function confirmDelete(event) {
+        // Exibe a pergunta de confirmação
+        const confirmDelete = confirm("Você tem certeza que deseja excluir este cadastro?");
+        
+        // Se o usuário cancelar, impede a navegação
+        if (!confirmDelete) {
+            event.preventDefault(); // Cancela a ação padrão do link
+            return false;
+        }
+
+        // Caso contrário, permite a navegação
+        return true;
+    }
+</script>
+
+<script>
+function formatarTelefone(numero) {
+    numero = numero.replace(/\D/g, ""); // Remove caracteres não numéricos
+    
+    if (numero.length === 11) { // Formato (XX) XXXXX-XXXX
+        return numero.replace(/(\d{2})(\d{5})(\d{4})/, "($1) $2-$3");
+    } else if (numero.length === 10) { // Formato (XX) XXXX-XXXX
+        return numero.replace(/(\d{2})(\d{4})(\d{4})/, "($1) $2-$3");
+    }
+    return numero; // Retorna o número original se não for válido
+}
+
+// Aplica a máscara nos elementos da tabela com classe "telefone"
+document.addEventListener("DOMContentLoaded", function() {
+    document.querySelectorAll(".telefone").forEach(function(elemento) {
+        elemento.textContent = formatarTelefone(elemento.textContent);
+    });
+});
+</script>
+
+
+
+<?php mysqli_close($conn);?>
+
+</body>
+
+</html>
